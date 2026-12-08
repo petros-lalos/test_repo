@@ -12,5 +12,6 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
         <?php
         echo "Hello World";
         ?>
+        This is an HTML code test!
     </body>
 </html>

@@ -6,11 +6,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>This is Petro's PAGE</title>
+        <title>This is Petro's PAGE 123</title>
     </head>
     <body>
         <?php
-        // put your code here
+        echo "Hello World";
         ?>
     </body>
 </html>
